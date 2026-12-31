@@ -1,4 +1,3 @@
-privacy.md
 # desktop-calendar 개인정보처리방침
 
 - **접근하는 정보:** Google 캘린더 목록과 일정 (읽기 전용)
